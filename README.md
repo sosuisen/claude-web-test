@@ -1,20 +1,43 @@
-# Hono Todo API
+# Hono Todo アプリ
 
-HonoフレームワークでシンプルなTodo CRUD APIを実装しました。
+HonoフレームワークでシンプルなTodo CRUD APIを実装し、Angular（最新版）でGUIを追加しました。
 
 ## セットアップ
+
+### バックエンド（Hono API）
 
 ```bash
 npm install
 ```
 
-## 開発サーバーの起動
+### フロントエンド（Angular）
 
 ```bash
-npm run dev
+cd frontend
+npm install
 ```
 
-サーバーは `http://localhost:3000` で起動します。
+## 開発サーバーの起動
+
+### バックエンドを起動
+
+```bash
+npm run backend
+```
+
+バックエンドAPIサーバーは `http://localhost:3000` で起動します。
+
+### フロントエンドを起動
+
+別のターミナルで：
+
+```bash
+npm run frontend
+```
+
+AngularアプリケーションはAngular開発サーバー（通常は `http://localhost:4200`）で起動します。
+
+ブラウザで `http://localhost:4200` を開くと、Todoアプリが使えます。
 
 ## API エンドポイント
 
@@ -87,6 +110,14 @@ curl -X DELETE http://localhost:3000/todos/1
 
 ## 技術スタック
 
+### バックエンド
 - [Hono](https://hono.dev/) - 高速で軽量なWebフレームワーク
 - TypeScript
 - Node.js
+
+### フロントエンド
+- [Angular](https://angular.dev/) (最新版) - モダンなWebアプリケーションフレームワーク
+- TypeScript
+- Standalone Components
+- HttpClient for API integration
+- Reactive Forms

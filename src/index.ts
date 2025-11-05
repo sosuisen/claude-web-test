@@ -1,5 +1,6 @@
 import { Hono } from 'hono'
 import { serve } from '@hono/node-server'
+import { cors } from 'hono/cors'
 
 // Todo型定義
 interface Todo {
@@ -11,6 +12,12 @@ interface Todo {
 
 // アプリケーション初期化
 const app = new Hono()
+
+// CORS設定
+app.use('/*', cors({
+  origin: 'http://localhost:4200',
+  credentials: true,
+}))
 
 // メモリ内データストア
 let todos: Todo[] = [

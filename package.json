@@ -6,7 +6,9 @@
   "scripts": {
     "dev": "tsx watch src/index.ts",
     "start": "node dist/index.js",
-    "build": "tsc"
+    "build": "tsc",
+    "frontend": "cd frontend && npm start",
+    "backend": "npm run dev"
   },
   "keywords": [
     "hono",
